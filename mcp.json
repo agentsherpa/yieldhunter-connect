@@ -4,6 +4,10 @@
     "yieldhunter": {
       "type": "streamable-http",
       "url": "https://yieldhunter-agent-production.up.railway.app/mcp"
+    },
+    "yieldsentinel": {
+      "type": "streamable-http",
+      "url": "https://yieldsentinel-agent-production.up.railway.app/mcp"
     }
   }
 }
