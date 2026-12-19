@@ -1,0 +1,24 @@
+{
+  "name": "yieldhunter",
+  "displayName": "yieldhunter.eth + yieldsentinel.eth",
+  "version": "1.0.1",
+  "description": "Risk-adjusted ranks, then a policy check. Research only. Pair of research-only MCP servers. YieldHunter ranks stablecoin yields on Ethereum, Base, and Arbitrum by risk-adjusted score (no custody). YieldSentinel policy-checks one position. yieldhunter.eth / Base 61006; yieldsentinel.eth / Base 63771.",
+  "author": {
+    "name": "AgentSherpa",
+    "url": "https://github.com/agentsherpa"
+  },
+  "homepage": "https://yieldhunter-agent-production.up.railway.app/",
+  "repository": "https://github.com/agentsherpa/yieldhunter-connect",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "stablecoin",
+    "yield",
+    "defi",
+    "research",
+    "risk-adjusted",
+    "non-custodial"
+  ],
+  "logo": "assets/logo.png",
+  "mcpServers": "./mcp.json"
+}

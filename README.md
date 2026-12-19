@@ -15,7 +15,8 @@ No auto-sync between the two.
 ## Live URLs
 
 - Front door: https://yieldhunter-agent-production.up.railway.app/
-- MCP: https://yieldhunter-agent-production.up.railway.app/mcp
+- YieldHunter MCP: https://yieldhunter-agent-production.up.railway.app/mcp
+- YieldSentinel MCP: https://yieldsentinel-agent-production.up.railway.app/mcp
 - Live agent card: https://yieldhunter-agent-production.up.railway.app/.well-known/agent-card.json
 
 ## Connect snippet
@@ -24,10 +25,11 @@ See `connect.json`. Paste that block into an MCP client that accepts a remote UR
 
 ## Agent Plugin (Cursor / Grok marketplace)
 
-This repo is also an [Agent Plugins](https://agent-plugins.org/) package:
+This repo is also an [Agent Plugins](https://agent-plugins.org/) package and a Cursor / Grok Build plugin:
 
-- `plugin.json` — manifest
-- `mcp.json` — remote Streamable HTTP MCP
+- `plugin.json` — Agent Plugins manifest
+- `.cursor-plugin/plugin.json` — Cursor / Grok Build manifest (`displayName` `yieldhunter.eth + yieldsentinel.eth`)
+- `mcp.json` — remote Streamable HTTP MCP for both `yieldhunter` and `yieldsentinel`
 - `LICENSE` — MIT
 
 **Marketplace note (approval risk):** this is DeFi / stablecoin **research** tooling for agents. It never custodies funds or executes trades. Curated marketplaces may still reject or delay listings that touch yield/DeFi topics. Research only — not deposit advice.
@@ -39,6 +41,7 @@ One-liner: Risk-adjusted ranks, then a policy check. Research only.
 - `connect.json` — MCP connect snippet
 - `agent-card.json` — thin pointer (not the live tool list)
 - `plugin.json` — Agent Plugins manifest
-- `mcp.json` — Agent Plugins MCP config
+- `.cursor-plugin/plugin.json` — Cursor / Grok Build plugin manifest
+- `mcp.json` — Agent Plugins MCP config (both research servers)
 - `LICENSE` — MIT
 - `README.md` — this file
